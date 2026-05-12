@@ -110,7 +110,7 @@ def compute_forces(spans, moments, pts=100):
 class BeamApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("CE 257 Beam Solver (Three-Moment Equation)")
+        self.root.title("Beam Solver (Three-Moment Equation)")
         self.root.geometry("1050x720")
         self.spans = []
         self.setup_ui()
